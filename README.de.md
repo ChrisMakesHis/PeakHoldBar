@@ -27,7 +27,7 @@ Genau diese Anzeige wollte ich auf meinem Mac wiederhaben. Jetzt teile ich sie m
 - **Drei Anzeigeorte, frei kombinierbar:** Touch Bar, **Menüleiste** und ein Fenster auf dem Bildschirm (im Touch-Bar-Look oder als vertikales Tape-Deck-Meter). Läuft auf **jedem Mac** – die Touch Bar ist ein Extra, kein Muss.
 - **Titel, Interpret und Spielzeit** in einer Punktmatrix-Anzeige – aus „Läuft gerade“ des Systems (Plex, Safari/YouTube, Musik, Spotify, Podcasts …), direkt vom **Plex**-Server oder aus Browser-Tabs.
 - **Bedienen wie ein Tape Deck:** Play/Pause, Weiter, Zurück und **Spulen** (◀◀/▶▶ halten), Lautstärke per Wischen über die Touch Bar.
-- **PEAK und AVG:** Spitzenpegel wie beim Tape Deck (20 dB/s Abfall) oder Durchschnitt mit Spitze darüber. Peak-Hold mit einstellbarer Haltedauer, **OVER**-Anzeige.
+- **PEAK und AVG:** Spitzenpegel wie beim Tape Deck (einstellbarer Rücklauf, Standard 32 dB/s) oder Durchschnitt mit Spitze darüber. Peak-Hold mit einstellbarer Haltedauer, **OVER**-Anzeige.
 - **Vier Farben:** Blau (VFD), Grün, Bernstein, Weiß.
 - **Synchron bei AirPlay und Bluetooth:** Das Meter wartet so lange, wie der Ton zum Lautsprecher braucht.
 - **Sparsam:** weniger Bilder pro Sekunde im Akkubetrieb und bei Stille, Pause bei gesperrtem Bildschirm.

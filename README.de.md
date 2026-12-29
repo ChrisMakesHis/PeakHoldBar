@@ -10,9 +10,9 @@ Leuchtsegmente wie bei einer Fluoreszenzanzeige (VFD), Peak-Hold, roter Bereich 
 Es zeigt den <b>Systemton</b>: alles, was dein Mac gerade abspielt.
 </p>
 
-<p align="center"><a href="https://github.com/ChrisMakesHis/PeakHoldBar/releases/latest/download/Peak-Hold-Bar.dmg"><b>⬇ Download (DMG)</b></a> · <a href="https://peakholdbar.com/de">peakholdbar.com</a> · Freeware</p>
+<p align="center"><a href="https://github.com/ChrisMakesHis/PeakHoldBar/releases/latest/download/Peak-Hold-Bar.dmg"><b>⬇ Download (DMG)</b></a> · <a href="https://chrismakeshis.com/de/peakholdbar">chrismakeshis.com/peakholdbar</a> · Freeware</p>
 
-<p align="center"><a href="https://peakholdbar.com/de"><img src="screenshots/site-keyboard-de.png" width="860" alt="So sieht Peak Hold Bar in der Touch Bar aus – mit Titel, Spielzeit und Lautstärke."></a></p>
+<p align="center"><a href="https://chrismakeshis.com/de/peakholdbar"><img src="screenshots/site-keyboard-de.png" width="860" alt="So sieht Peak Hold Bar in der Touch Bar aus – mit Titel, Spielzeit und Lautstärke."></a></p>
 <p align="center"><sub>So sieht Peak Hold Bar in der Touch Bar aus – mit Titel, Spielzeit und Lautstärke.</sub></p>
 
 ## Warum es Peak Hold Bar gibt
@@ -47,7 +47,7 @@ Genau diese Anzeige wollte ich auf meinem Mac wiederhaben. Jetzt teile ich sie m
 
 <p align="center"><img src="screenshots/site-keyboard-amber-de.png" width="860" alt="Peak Hold Bar in Bernstein in der Touch Bar"></p>
 
-Mehr Bilder und alle Infos auf **[peakholdbar.com](https://peakholdbar.com/de)**.
+Mehr Bilder und alle Infos auf **[chrismakeshis.com/peakholdbar](https://chrismakeshis.com/de/peakholdbar)**.
 
 **Im Detail:**
 
@@ -92,11 +92,11 @@ In der Menüleiste und im Fenster geht dasselbe mit Maus oder Trackpad. Alle Opt
 
 ## Datenschutz
 
-Der Ton wird nur im Speicher in Pegelwerte umgerechnet – nichts wird aufgezeichnet, gespeichert oder übertragen. Details: [Datenschutzerklärung](https://peakholdbar.com/de/datenschutz).
+Der Ton wird nur im Speicher in Pegelwerte umgerechnet – nichts wird aufgezeichnet, gespeichert oder übertragen. Details: [Datenschutzerklärung](https://chrismakeshis.com/de/peakholdbar/datenschutz).
 
 ## Hilfe & Kontakt
 
-Probleme oder Fragen? In der App unter *Hilfe → Diagnose senden …* – das öffnet eine Mail an **support@peakholdbar.com** mit einem Diagnosebericht (ohne Titel, Passwörter oder Adressen).
+Probleme oder Fragen? In der App unter *Hilfe → Diagnose senden …* – das öffnet eine Mail an **[support@chrismakeshis.com](mailto:support@chrismakeshis.com?subject=%5BPeak%20Hold%20Bar%5D%20Kontakt%20%C3%BCber%20GitHub)** mit einem Diagnosebericht (ohne Titel, Passwörter oder Adressen).
 
 ## Unterstützen
 

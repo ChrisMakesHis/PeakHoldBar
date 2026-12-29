@@ -10,9 +10,9 @@ Glowing segments like a vacuum fluorescent display (VFD), peak hold, red zone fr
 It shows the <b>system audio</b>: everything your Mac is playing right now.
 </p>
 
-<p align="center"><a href="https://github.com/ChrisMakesHis/PeakHoldBar/releases/latest/download/Peak-Hold-Bar.dmg"><b>⬇ Download (DMG)</b></a> · <a href="https://peakholdbar.com/en">peakholdbar.com</a> · Freeware</p>
+<p align="center"><a href="https://github.com/ChrisMakesHis/PeakHoldBar/releases/latest/download/Peak-Hold-Bar.dmg"><b>⬇ Download (DMG)</b></a> · <a href="https://chrismakeshis.com/en/peakholdbar">chrismakeshis.com/peakholdbar</a> · Freeware</p>
 
-<p align="center"><a href="https://peakholdbar.com/en"><img src="screenshots/site-keyboard.png" width="860" alt="This is Peak Hold Bar in the Touch Bar – with title, playing time and volume."></a></p>
+<p align="center"><a href="https://chrismakeshis.com/en/peakholdbar"><img src="screenshots/site-keyboard.png" width="860" alt="This is Peak Hold Bar in the Touch Bar – with title, playing time and volume."></a></p>
 <p align="center"><sub>This is Peak Hold Bar in the Touch Bar – with title, playing time and volume.</sub></p>
 
 ## Why Peak Hold Bar exists
@@ -47,7 +47,7 @@ That's exactly the display I wanted back on my Mac. Now I'm sharing it with ever
 
 <p align="center"><img src="screenshots/site-keyboard-amber.png" width="860" alt="Peak Hold Bar in amber in the Touch Bar"></p>
 
-More pictures and all the details at **[peakholdbar.com](https://peakholdbar.com/en)**.
+More pictures and all the details at **[chrismakeshis.com/peakholdbar](https://chrismakeshis.com/en/peakholdbar)**.
 
 **In detail:**
 
@@ -92,11 +92,11 @@ The menu bar and the window work the same with mouse or trackpad. All options ar
 
 ## Privacy
 
-The sound is only turned into level values in memory – nothing is recorded, stored or transmitted. Details: [privacy policy](https://peakholdbar.com/en/privacy).
+The sound is only turned into level values in memory – nothing is recorded, stored or transmitted. Details: [privacy policy](https://chrismakeshis.com/en/peakholdbar/privacy).
 
 ## Help & contact
 
-Problems or questions? In the app, *Help → Send Diagnostics …* opens a mail to **support@peakholdbar.com** with a diagnostics report (without titles, passwords or addresses).
+Problems or questions? In the app, *Help → Send Diagnostics …* opens a mail to **[support@chrismakeshis.com](mailto:support@chrismakeshis.com?subject=%5BPeak%20Hold%20Bar%5D%20Contact%20via%20GitHub)** with a diagnostics report (without titles, passwords or addresses).
 
 ## Support
 
